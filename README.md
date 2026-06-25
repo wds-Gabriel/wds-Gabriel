@@ -43,4 +43,4 @@ Profissional em desenvolvimento com foco em **Ciência de Dados, Finanças Quant
 
 ## 📨 Contato Profissional
 
-* **LinkedIn:** [Link para o seu perfil]
+* **LinkedIn:** https://www.linkedin.com/in/gabriel-william-b14a75173/
